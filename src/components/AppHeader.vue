@@ -19,7 +19,7 @@ const emit = defineEmits<{ reset: [] }>();
       </span>
       <span class="brand-name">
         <strong>数独挑战</strong>
-        <small>SUDOKU STUDIO</small>
+        <small>‌SUDOKU HAASTE</small>
       </span>
     </div>
 
