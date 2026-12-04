@@ -1,0 +1,104 @@
+:root {
+  /* Theme palette: spring green, tender green and sunny yellow. */
+  --color-primary: #47A069;
+  --color-primary-dark: #32764E;
+  --color-primary-deep: #275F40;
+  --color-primary-soft: #A6E488;
+  --color-primary-faint: #F0F8E9;
+  --color-primary-shadow: #47A06926;
+  --color-accent: #FEE33C;
+  --color-accent-soft: #FFF8C9;
+  --color-accent-dark: #C3A91B;
+  --color-canvas: #FBFDF8;
+  --color-surface: #FFFFFF;
+  --color-surface-glass: #FFFFFFF2;
+  --color-surface-muted: #F3F6EF;
+  --color-text: #234B34;
+  --color-muted: #718276;
+  --color-border: #DFE8DA;
+  --color-border-strong: #C9D7C3;
+  --color-grid-line: #DDE7D8;
+  --color-cell-peer: #F0F7E9;
+  --color-progress-track: #E5EDDF;
+  --color-danger: #C75D47;
+  --color-danger-soft: #FCEAE3;
+  --color-on-primary: #FFFFFF;
+  --color-on-primary-soft: #D7F2C3;
+  --color-shadow: #28533B17;
+  --color-shadow-soft: #234B3412;
+  --color-shadow-strong: #183D2933;
+  --color-backdrop: #173C2A80;
+  --color-transparent: transparent;
+
+  --font-sans: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-number: "Avenir Next", "DIN Alternate", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-canvas);
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 8% 6%, var(--color-primary-faint), var(--color-transparent) 27%),
+    radial-gradient(circle at 96% 40%, var(--color-accent-soft), var(--color-transparent) 22%),
+    var(--color-canvas);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+  touch-action: manipulation;
+}
+
+button:not(:disabled),
+summary {
+  cursor: pointer;
+}
+
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--color-accent-dark);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.42;
+}
+
+::selection {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
