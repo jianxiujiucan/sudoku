@@ -274,11 +274,14 @@ const digits = computed(() =>
 @media (min-width: 1024px) {
   .number-pad.digits-9,
   .number-pad.digits-6 {
-    grid-template-columns: repeat(9, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .number-key {
     min-height: 54px;
+  }
+  .input-panel {
+    padding: 50px 0 0;
   }
 }
 </style>

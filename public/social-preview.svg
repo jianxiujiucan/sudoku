@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>数独挑战 · Sudoku Haaste</title>
+  <desc>春日绿色主题的数独挑战链接预览图</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0F8E9"/>
+      <stop offset="0.55" stop-color="#FBFDF8"/>
+      <stop offset="1" stop-color="#FFF8C9"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#A6E488" opacity="0.34"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <circle cx="1115" cy="65" r="185" fill="#FEE33C" opacity="0.18"/>
+  <circle cx="70" cy="610" r="190" fill="#A6E488" opacity="0.2"/>
+
+  <g transform="translate(88 76)">
+    <g transform="rotate(-4 37 35)">
+      <rect x="4" y="10" width="66" height="66" rx="18" fill="#32764E"/>
+      <rect x="4" y="4" width="66" height="66" rx="18" fill="#47A069"/>
+      <g stroke="#D7F2C3" stroke-width="1.8">
+        <rect x="14" y="14" width="13" height="13" rx="2" fill="#FFFFFF"/>
+        <rect x="30.5" y="14" width="13" height="13" rx="2" fill="#47A069"/>
+        <rect x="47" y="14" width="13" height="13" rx="2" fill="#FFFFFF"/>
+        <rect x="14" y="30.5" width="13" height="13" rx="2" fill="#47A069"/>
+        <rect x="30.5" y="30.5" width="13" height="13" rx="2" fill="#FFFFFF"/>
+        <rect x="47" y="30.5" width="13" height="13" rx="2" fill="#47A069"/>
+        <rect x="14" y="47" width="13" height="13" rx="2" fill="#FFFFFF"/>
+        <rect x="30.5" y="47" width="13" height="13" rx="2" fill="#47A069"/>
+        <rect x="47" y="47" width="13" height="13" rx="2" fill="#FFFFFF"/>
+      </g>
+      <circle cx="69" cy="5" r="9" fill="#FEE33C" stroke="#FFFFFF" stroke-width="3"/>
+    </g>
+    <text x="94" y="42" fill="#234B34" font-family="Avenir Next, PingFang SC, Microsoft YaHei, sans-serif" font-size="38" font-weight="800" letter-spacing="3">数独挑战</text>
+    <text x="96" y="68" fill="#47A069" font-family="Avenir Next, sans-serif" font-size="14" font-weight="700" letter-spacing="5">SUDOKU HAASTE</text>
+  </g>
+
+  <g font-family="Avenir Next, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="88" y="290" fill="#234B34" font-size="66" font-weight="800" letter-spacing="-2">让数字，各归其位。</text>
+    <rect x="88" y="315" width="288" height="14" rx="7" fill="#FEE33C" transform="rotate(-1 88 315)"/>
+    <text x="88" y="388" fill="#718276" font-size="25" font-weight="500">在数字之间，找到片刻专注。</text>
+
+    <g transform="translate(88 456)">
+      <rect width="432" height="58" rx="29" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="31" cy="29" r="8" fill="#47A069"/>
+      <text x="52" y="38" fill="#32764E" font-size="21" font-weight="650">三种宫格 · 四档难度 · 唯一解</text>
+    </g>
+  </g>
+
+  <g transform="translate(810 116) rotate(-4 160 160)">
+    <rect x="0" y="12" width="330" height="330" rx="28" fill="#32764E"/>
+    <rect width="330" height="330" rx="28" fill="#47A069"/>
+    <rect x="12" y="12" width="306" height="306" rx="19" fill="#FFFFFF"/>
+    <g stroke="#DDE7D8" stroke-width="2">
+      <path d="M46 12V318M80 12V318M114 12V318M148 12V318M182 12V318M216 12V318M250 12V318M284 12V318"/>
+      <path d="M12 46H318M12 80H318M12 114H318M12 148H318M12 182H318M12 216H318M12 250H318M12 284H318"/>
+    </g>
+    <g stroke="#32764E" stroke-width="4">
+      <path d="M114 12V318M216 12V318M12 114H318M12 216H318"/>
+    </g>
+    <rect x="148" y="12" width="34" height="34" fill="#FEE33C"/>
+    <g fill="#234B34" font-family="Avenir Next, sans-serif" font-size="23" font-weight="700" text-anchor="middle">
+      <text x="29" y="38">2</text><text x="63" y="38">5</text><text x="97" y="38">7</text>
+      <text x="131" y="38">6</text><text x="199" y="38">4</text><text x="267" y="38">1</text><text x="301" y="38">8</text>
+      <text x="63" y="72">6</text><text x="165" y="72">8</text><text x="199" y="72">9</text><text x="267" y="72">5</text><text x="301" y="72">7</text>
+      <text x="29" y="106">9</text><text x="63" y="106">1</text><text x="97" y="106">8</text><text x="165" y="106">7</text><text x="233" y="106">4</text>
+      <text x="29" y="140">6</text><text x="131" y="140">3</text><text x="165" y="140">9</text>
+      <text x="63" y="174">3</text><text x="199" y="174">5</text><text x="233" y="174">6</text><text x="267" y="174">7</text>
+      <text x="29" y="208">5</text><text x="63" y="208">8</text><text x="97" y="208">2</text><text x="165" y="208">4</text><text x="199" y="208">6</text>
+      <text x="63" y="242">4</text><text x="97" y="242">1</text><text x="165" y="242">5</text><text x="267" y="242">2</text><text x="301" y="242">6</text>
+      <text x="29" y="276">7</text><text x="63" y="276">2</text><text x="233" y="276">8</text>
+      <text x="29" y="310">8</text><text x="97" y="310">5</text><text x="131" y="310">2</text><text x="267" y="310">4</text><text x="301" y="310">1</text>
+    </g>
+    <circle cx="328" cy="2" r="18" fill="#FEE33C" stroke="#FFFFFF" stroke-width="6"/>
+  </g>
+
+  <text x="1112" y="576" fill="#32764E" opacity="0.72" font-family="Avenir Next, sans-serif" font-size="17" font-weight="700" text-anchor="end" letter-spacing="2">JIANXIUJIUCAN.CN/SUDOKU</text>
+</svg>

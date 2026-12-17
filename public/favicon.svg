@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>数独挑战</title>
+  <desc>绿色九宫格图标，右上角带黄色圆点</desc>
+
+  <g transform="rotate(-4 31 30)">
+    <rect x="8" y="12" width="44" height="44" rx="12" fill="#32764E"/>
+    <rect x="8" y="7" width="44" height="44" rx="12" fill="#47A069"/>
+
+    <g stroke="#D7F2C3" stroke-width="1.2">
+      <rect x="14" y="13" width="9.5" height="9.5" rx="1.2" fill="#FFFFFF"/>
+      <rect x="25.25" y="13" width="9.5" height="9.5" rx="1.2" fill="#47A069"/>
+      <rect x="36.5" y="13" width="9.5" height="9.5" rx="1.2" fill="#FFFFFF"/>
+
+      <rect x="14" y="24.25" width="9.5" height="9.5" rx="1.2" fill="#47A069"/>
+      <rect x="25.25" y="24.25" width="9.5" height="9.5" rx="1.2" fill="#FFFFFF"/>
+      <rect x="36.5" y="24.25" width="9.5" height="9.5" rx="1.2" fill="#47A069"/>
+
+      <rect x="14" y="35.5" width="9.5" height="9.5" rx="1.2" fill="#FFFFFF"/>
+      <rect x="25.25" y="35.5" width="9.5" height="9.5" rx="1.2" fill="#47A069"/>
+      <rect x="36.5" y="35.5" width="9.5" height="9.5" rx="1.2" fill="#FFFFFF"/>
+    </g>
+
+    <circle cx="51" cy="8" r="6.5" fill="#FEE33C" stroke="#FFFFFF" stroke-width="2.5"/>
+  </g>
+</svg>
